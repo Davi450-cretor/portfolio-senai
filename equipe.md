@@ -1,3 +1,4 @@
 # Equipe do Projeto
-Membros:
+Membros da equipe:
 - Instrutor
+- Ana
