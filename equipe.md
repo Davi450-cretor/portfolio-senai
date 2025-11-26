@@ -1,3 +1,4 @@
 # Equipe do Projeto
-Membros:
+Participantes:
 - Instrutor
+- Bruno
