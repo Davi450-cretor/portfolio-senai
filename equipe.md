@@ -1,4 +1,6 @@
 # Equipe do Projeto
-Participantes:
+Membros da equipe:
 - Instrutor
 - Bruno
+- Ana
+git
